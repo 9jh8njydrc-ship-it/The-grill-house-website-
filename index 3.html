@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spiri.dz – Boutique de sneakers en ligne en Algérie</title>
+<meta name="description" content="Onitsuka Tiger, Speedcat Ballet, NxJ Moon Shoe… Sneakers high quality avec boîte, livraison dans les 69 wilayas, paiement à la livraison.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👟</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ink:'#16130F', gold:'#B8893A', goldsoft:'#F1E6D0', paper:'#FBFAF7', wine:'#7A1F2B' },
+  fontFamily: { display:['"Bricolage Grotesque"','sans-serif'], body:['"DM Sans"','sans-serif'] }
+}}};
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'DM Sans',sans-serif}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+  :focus-visible{outline:3px solid #B8893A;outline-offset:2px}
+</style>
+</head>
+<body class="bg-paper text-ink antialiased pb-20 md:pb-0">
+
+<!-- NAV -->
+<header class="sticky top-0 z-40 bg-paper/90 backdrop-blur border-b border-ink/10">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#top" class="font-display font-extrabold text-xl tracking-tight">spiri<span class="text-gold">.dz</span></a>
+    <nav class="hidden md:flex gap-8 text-sm font-medium">
+      <a href="#modeles" class="hover:text-gold">Modèles</a>
+      <a href="#pourquoi" class="hover:text-gold">Pourquoi nous</a>
+      <a href="#avis" class="hover:text-gold">Avis</a>
+      <a href="#commander" class="hover:text-gold">Commander</a>
+    </nav>
+    <a href="#commander" class="hidden md:inline-block bg-ink text-white text-sm font-bold px-5 py-2.5 rounded-full hover:bg-gold transition-colors">Commander</a>
+    <button id="menuBtn" class="md:hidden p-2 -mr-2" aria-label="Ouvrir le menu" aria-expanded="false">
+      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-ink/10 bg-paper px-5 py-4 flex flex-col gap-4 font-medium">
+    <a href="#modeles">Modèles</a><a href="#pourquoi">Pourquoi nous</a><a href="#avis">Avis</a><a href="#commander">Commander</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="bg-ink text-white overflow-hidden">
+  <div class="max-w-6xl mx-auto px-5 py-14 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="inline-block bg-white/10 text-goldsoft text-sm px-3 py-1 rounded-full mb-5">Boutique en ligne 🇩🇿 · 17,4K abonnés sur Instagram</p>
+      <h1 class="font-display font-extrabold text-4xl sm:text-5xl md:text-6xl leading-[1.05] tracking-tight">Les sneakers que vous voyez sur Instagram, livrées chez vous.</h1>
+      <p class="mt-5 text-white/75 text-lg max-w-md">Onitsuka Tiger, Speedcat Ballet, NxJ Moon Shoe. Qualité high quality, boîte incluse, livraison dans les 69 wilayas.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <a href="#commander" class="bg-gold text-ink font-bold text-center px-7 py-3.5 rounded-full hover:bg-goldsoft transition-colors">Commander sur WhatsApp</a>
+        <a href="#modeles" class="border border-white/30 text-center font-medium px-7 py-3.5 rounded-full hover:bg-white/10">Voir les modèles</a>
+      </div>
+      <p class="mt-6 text-sm text-white/60" dir="rtl" lang="ar">التوصيل متوفر لجميع الولايات والدفع عند الاستلام</p>
+    </div>
+    <!-- Sneaker illustration -->
+    <div class="relative">
+      <div class="absolute inset-0 m-auto w-4/5 aspect-square rounded-full bg-gold/25 blur-3xl"></div>
+      <svg viewBox="0 0 400 240" class="relative w-full drop-shadow-2xl" role="img" aria-label="Illustration d'une sneaker blanche à bandes bordeaux">
+        <path d="M20 170 C20 140 40 120 75 118 L140 112 C170 80 200 60 245 60 C280 60 300 90 330 112 C365 118 385 135 385 165 L385 185 L20 185 Z" fill="#F4EFE4"/>
+        <path d="M140 112 C175 128 215 128 250 112" stroke="#7A1F2B" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M120 135 C170 160 230 160 300 128" stroke="#7A1F2B" stroke-width="10" fill="none" stroke-linecap="round"/>
+        <path d="M205 72 l14 22 M225 68 l14 22 M245 68 l12 20" stroke="#16130F" stroke-width="4" stroke-linecap="round" opacity=".35"/>
+        <rect x="14" y="178" width="378" height="26" rx="13" fill="#C9A66B"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- MODELES -->
+<section id="modeles" class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+  <h2 class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">Nos modèles du moment</h2>
+  <p class="mt-3 text-ink/70 max-w-xl">Plusieurs coloris par modèle. Pointures du 35 au 41 selon les modèles.</p>
+  <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5" id="products"></div>
+  <p class="mt-6 text-sm text-ink/60">Prix indicatifs en dinars algériens. Promotions régulières : confirmez le prix du jour sur WhatsApp.</p>
+</section>
+
+<!-- POURQUOI -->
+<section id="pourquoi" class="bg-goldsoft">
+  <div class="max-w-6xl mx-auto px-5 py-16 md:py-20">
+    <h2 class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">Commander sans risque</h2>
+    <div class="mt-10 grid md:grid-cols-3 gap-8">
+      <div><h3 class="font-display font-bold text-xl">Livraison dans les 69 wilayas</h3><p class="mt-2 text-ink/75">Où que vous soyez en Algérie, votre paire est expédiée chez vous.</p></div>
+      <div><h3 class="font-display font-bold text-xl">Paiement à la livraison</h3><p class="mt-2 text-ink/75">Vous payez à la réception de votre colis, pas avant.</p></div>
+      <div><h3 class="font-display font-bold text-xl">Boîte incluse</h3><p class="mt-2 text-ink/75">Chaque paire arrive dans sa boîte, prête à offrir ou à ranger.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section id="avis" class="max-w-6xl mx-auto px-5 py-16 md:py-24">
+  <h2 class="font-display font-extrabold text-3xl md:text-4xl tracking-tight">Ce que disent nos clientes</h2>
+  <p class="mt-3 text-ink/70">Retrouvez d'autres retours dans les stories « Retour » sur Instagram.</p>
+  <div class="mt-10 grid md:grid-cols-3 gap-5">
+    <figure class="bg-white border border-ink/10 rounded-2xl p-6">
+      <div class="text-gold" aria-label="5 étoiles">★★★★★</div>
+      <blockquote class="mt-3 text-lg leading-snug">« Reçues en 3 jours, la pointure est parfaite et la boîte est top. »</blockquote>
+      <figcaption class="mt-4 text-sm text-ink/60">Samira · Onitsuka Tiger Mexico 66</figcaption>
+    </figure>
+    <figure class="bg-white border border-ink/10 rounded-2xl p-6">
+      <div class="text-gold" aria-label="5 étoiles">★★★★★</div>
+      <blockquote class="mt-3 text-lg leading-snug">« Les Speedcat Ballet sont encore plus jolies en vrai. Je recommande. »</blockquote>
+      <figcaption class="mt-4 text-sm text-ink/60">Meriem · Speedcat Ballet</figcaption>
+    </figure>
+    <figure class="bg-white border border-ink/10 rounded-2xl p-6">
+      <div class="text-gold" aria-label="5 étoiles">★★★★★</div>
+      <blockquote class="mt-3 text-lg leading-snug">« Réponse rapide sur WhatsApp et paiement à la livraison. Sérieux. »</blockquote>
+      <figcaption class="mt-4 text-sm text-ink/60">Yasmine · NxJ Moon Shoe</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- COMMANDER -->
+<section id="commander" class="bg-ink text-white">
+  <div class="max-w-3xl mx-auto px-5 py-16 md:py-24 text-center">
+    <h2 class="font-display font-extrabold text-3xl md:text-5xl tracking-tight">Prête à choisir votre paire ?</h2>
+    <p class="mt-4 text-white/70">Choisissez un modèle et une pointure, on prépare votre message WhatsApp.</p>
+    <div class="mt-8 grid sm:grid-cols-2 gap-3 text-left">
+      <label class="block text-sm">Modèle
+        <select id="selModel" class="mt-1 w-full rounded-xl bg-white text-ink px-4 py-3"></select>
+      </label>
+      <label class="block text-sm">Pointure
+        <select id="selSize" class="mt-1 w-full rounded-xl bg-white text-ink px-4 py-3"></select>
+      </label>
+    </div>
+    <a id="waBtn" href="#" target="_blank" rel="noopener" class="mt-6 inline-block w-full sm:w-auto bg-gold text-ink font-bold px-8 py-4 rounded-full hover:bg-goldsoft transition-colors">Commander sur WhatsApp</a>
+    <div class="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white/70">
+      <a class="hover:text-gold" href="tel:+213550339148">Appeler : 0550 33 91 48</a>
+      <a class="hover:text-gold" href="https://t.me/spirishop" target="_blank" rel="noopener">Telegram</a>
+      <a class="hover:text-gold" href="https://instagram.com/spiri.213" target="_blank" rel="noopener">Instagram @spiri.213</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-ink text-white/50 text-sm text-center px-5 pb-10">
+  <p>© <span id="yr"></span> Spiri.dz · Boutique en ligne · Algérie</p>
+</footer>
+
+<!-- Sticky mobile CTA -->
+<a href="#commander" class="md:hidden fixed bottom-4 left-4 right-4 z-50 bg-gold text-ink font-bold text-center py-3.5 rounded-full shadow-xl">Commander sur WhatsApp</a>
+
+<script>
+const PHONE = "213550339148";
+const products = [
+  { name:"Onitsuka Tiger Mexico 66", price:"dès 9 200 DA", sizes:[35,36,37,38,39,40], c:["#F4EFE4","#2F4A63","#C9A66B"], note:"13 coloris disponibles" },
+  { name:"Onitsuka Tiger Tokuten", price:"10 800 DA", sizes:[36,37,38,39,40], c:["#F4EFE4","#7A1F2B","#C9A66B"], note:"Plusieurs coloris" },
+  { name:"Speedcat Ballet", price:"dès 9 800 DA", sizes:[35,36,37,38,39,40,41], c:["#F1D3D6","#16130F","#F4EFE4"], note:"Lace, Rosie et plus" },
+  { name:"NxJ Moon Shoe", price:"11 500 DA", sizes:[37,38,39,40,41], c:["#E8E8E8","#9AA3AD","#16130F"], note:"Plusieurs coloris" }
+];
+const grid = document.getElementById('products');
+products.forEach((p,i)=>{
+  grid.insertAdjacentHTML('beforeend',`
+  <article class="bg-white border border-ink/10 rounded-2xl overflow-hidden flex flex-col">
+    <div class="h-40 flex items-center justify-center" style="background:${p.c[2]}22">
+      <svg viewBox="0 0 400 200" class="w-4/5" aria-hidden="true">
+        <path d="M20 150 C20 120 40 102 75 100 L140 94 C170 62 200 42 245 42 C280 42 300 72 330 94 C365 100 385 117 385 147 L385 165 L20 165 Z" fill="${p.c[0]}" stroke="#16130F" stroke-opacity=".15"/>
+        <path d="M120 118 C170 142 230 142 300 110" stroke="${p.c[1]}" stroke-width="12" fill="none" stroke-linecap="round"/>
+        <rect x="14" y="158" width="378" height="24" rx="12" fill="${p.c[2]}"/>
+      </svg>
+    </div>
+    <div class="p-5 flex flex-col flex-1">
+      <h3 class="font-display font-bold text-lg leading-tight">${p.name}</h3>
+      <p class="text-sm text-ink/60 mt-1">${p.note}</p>
+      <p class="text-sm text-ink/60">Pointures ${p.sizes[0]}–${p.sizes[p.sizes.length-1]}</p>
+      <p class="mt-3 font-bold text-wine">${p.price}</p>
+      <button data-i="${i}" class="pick mt-4 border border-ink rounded-full py-2.5 font-medium hover:bg-ink hover:text-white transition-colors">Choisir ce modèle</button>
+    </div>
+  </article>`);
+});
+
+const selModel = document.getElementById('selModel');
+const selSize = document.getElementById('selSize');
+const waBtn = document.getElementById('waBtn');
+products.forEach((p,i)=>selModel.add(new Option(p.name,i)));
+function fillSizes(){
+  selSize.innerHTML='';
+  products[selModel.value].sizes.forEach(s=>selSize.add(new Option('Pointure '+s,s)));
+  updateLink();
+}
+function updateLink(){
+  const p = products[selModel.value];
+  const msg = `Salam, je souhaite commander : ${p.name}, pointure ${selSize.value}. Pouvez-vous me confirmer les coloris disponibles et le prix ?`;
+  waBtn.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
+}
+selModel.addEventListener('change',fillSizes);
+selSize.addEventListener('change',updateLink);
+fillSizes();
+
+document.querySelectorAll('.pick').forEach(b=>b.addEventListener('click',()=>{
+  selModel.value=b.dataset.i; fillSizes();
+  document.getElementById('commander').scrollIntoView({behavior:'smooth'});
+}));
+
+const menuBtn=document.getElementById('menuBtn'), menu=document.getElementById('mobileMenu');
+menuBtn.addEventListener('click',()=>{
+  const open=menu.classList.toggle('hidden')===false;
+  menuBtn.setAttribute('aria-expanded',open);
+});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.add('hidden');menuBtn.setAttribute('aria-expanded','false');}));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
